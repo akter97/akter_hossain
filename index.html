@@ -4,50 +4,65 @@
 <meta name="description" content="Akter Hossain, Software Engineer at Enrich Coder LLC. ASP.NET Core, C#, Angular, Node.js, SQL Server, ERP and cloud platforms.">
 <link rel="icon" type="image/jpeg" href="./Images/favicon/software-developer-icon.jpg">
 <style>
+:root{--navy:#0a1633;--navy2:#101f45;--accent:#2563eb;--ink:#16213d;--muted:#5b6b87;--line:#e3e9f2;--bg:#f6f8fb;--card:#ffffff}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(1100px 620px at 85% -5%,#2f6bff 0,transparent 55%),radial-gradient(900px 600px at -10% 30%,#0b3bb8 0,transparent 55%),linear-gradient(180deg,#041a63 0,#062a9e 38%,#041a63 100%);color:#0a1f4d;line-height:1.65;width:100%}
-a{color:#0b3bb8;text-decoration:none}.wrap{width:100%;max-width:1400px;margin:auto;padding:0 clamp(16px,4vw,48px)}
-nav{position:sticky;top:0;z-index:20;background:rgba(3,22,84,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.18)}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(16px,4vw,48px);width:100%;max-width:1400px;margin:auto;flex-wrap:wrap}
-.logo{font-weight:900;font-size:21px;color:#fff;letter-spacing:-.02em}.logo span{color:#7db4ff}
-.links{display:flex;gap:8px;flex-wrap:wrap}.links a{color:#eaf2ff;font-weight:650;font-size:14px;padding:7px 14px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(255,255,255,.08)}
-.links a:hover{background:#fff;color:#062a9e}
-.hero{padding:clamp(34px,6vw,76px) 0 26px;color:#fff}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;width:100%;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}.wrap{width:100%;max-width:1280px;margin:auto;padding:0 clamp(18px,4vw,44px)}
+nav{position:sticky;top:0;z-index:20;background:rgba(10,22,51,.97);border-bottom:1px solid rgba(255,255,255,.09)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px clamp(18px,4vw,44px);width:100%;max-width:1280px;margin:auto;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;color:#fff;letter-spacing:-.02em}.logo span{color:#7aa7f8}
+.links{display:flex;gap:4px;flex-wrap:wrap}.links a{color:#d7e1f2;font-weight:600;font-size:14px;padding:7px 13px;border-radius:999px}
+.links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.hero{background:radial-gradient(900px 480px at 88% -10%,rgba(37,99,235,.32) 0,transparent 55%),linear-gradient(180deg,var(--navy) 0,var(--navy2) 100%);padding:clamp(40px,6vw,72px) 0 clamp(40px,6vw,68px)}
 .hero-grid{display:grid;grid-template-columns:1.65fr .85fr;gap:22px;align-items:stretch}
-.bento{background:linear-gradient(145deg,#1d4ed8 0,#5b9bff 42%,#dbeafe 72%,#ffffff 100%);border:1px solid rgba(255,255,255,.65);border-radius:32px;padding:clamp(24px,4vw,44px);box-shadow:0 28px 60px rgba(0,8,45,.42)}
-.bento.light{background:linear-gradient(150deg,#ffffff 0,#dbeafe 55%,#93c5fd 100%)}
-.eyebrow{display:inline-block;letter-spacing:.13em;text-transform:uppercase;font-size:12px;font-weight:800;color:#062a9e;background:rgba(255,255,255,.88);padding:7px 14px;border-radius:999px}
-h1{font-size:clamp(42px,6.5vw,76px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 10px;color:#fff;text-shadow:0 3px 24px rgba(3,22,84,.35)}
-.hero h2{font-size:clamp(20px,3vw,30px);line-height:1.25;color:#eef5ff;font-weight:750}.hero p{color:#f2f7ff;margin:16px 0;max-width:760px;font-size:17px}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.btn{display:inline-block;background:#050505;color:#fff;padding:13px 24px;border-radius:999px;font-weight:800;border:2px solid #050505;box-shadow:0 14px 28px rgba(0,0,0,.28)}
-.btn.ghost{background:rgba(255,255,255,.92);color:#062a9e;border-color:rgba(255,255,255,.9)}
-.hero-photo{display:flex;flex-direction:column;gap:16px;justify-content:center;align-items:center;text-align:center}
-.hero-photo img{width:min(300px,80%);aspect-ratio:1;object-fit:cover;border-radius:28px;border:5px solid rgba(255,255,255,.9);box-shadow:0 24px 48px rgba(3,22,84,.4)}
-.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.pill{display:inline-block;padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.9);color:#0a2f9e;font-size:13px;font-weight:750;border:1px solid rgba(10,47,158,.16)}
-.pill.dark{background:#050505;color:#fff;border-color:#050505}
-section{padding:clamp(34px,5vw,62px) 0}.title{font-size:clamp(30px,4vw,42px);letter-spacing:-.025em;color:#fff;margin-bottom:8px}.sub{color:#c9ddff;margin-bottom:26px;max-width:820px}
-.card{background:linear-gradient(150deg,#2f6bff 0,#93c5fd 46%,#ffffff 100%);border:1px solid rgba(255,255,255,.65);border-radius:28px;padding:26px;box-shadow:0 22px 46px rgba(0,8,45,.34);height:100%}
-.card.alt{background:linear-gradient(150deg,#ffffff 0,#dbeafe 58%,#7db4ff 125%)}
-.card h3{font-size:20px;line-height:1.3;margin-bottom:9px;color:#071d55}.card p{color:#243b73}
+.bento{background:linear-gradient(160deg,#ffffff 0,#f4f8ff 100%);border:1px solid var(--line);border-radius:24px;padding:clamp(26px,4vw,44px);box-shadow:0 18px 44px rgba(10,22,51,.22)}
+.bento.light{background:#fff}
+.eyebrow{display:inline-block;letter-spacing:.14em;text-transform:uppercase;font-size:11.5px;font-weight:750;color:var(--accent);background:#eaf1fe;border:1px solid #d6e4fd;padding:7px 14px;border-radius:999px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.04;letter-spacing:-.035em;margin:20px 0 12px;color:var(--navy);font-weight:820}
+.hero h2{font-size:clamp(19px,2.6vw,27px);line-height:1.3;color:#2b3c63;font-weight:700;letter-spacing:-.01em}.hero p{color:var(--muted);margin:16px 0;max-width:720px;font-size:16.5px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;background:var(--navy);color:#fff;padding:12px 24px;border-radius:999px;font-weight:700;font-size:15px;border:1.5px solid var(--navy);box-shadow:0 8px 20px rgba(10,22,51,.18)}
+.btn:hover{background:var(--accent);border-color:var(--accent)}
+.btn.ghost{background:#fff;color:var(--navy);border-color:#c9d5e8;box-shadow:none}.btn.ghost:hover{border-color:var(--accent);color:var(--accent);background:#f4f8ff}
+.hero-photo{display:flex;flex-direction:column;gap:18px;justify-content:center;align-items:center;text-align:center}
+.hero-photo img{width:min(290px,80%);aspect-ratio:1;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 16px 36px rgba(10,22,51,.16)}
+.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.pill{display:inline-block;padding:6px 13px;border-radius:999px;background:#eef3fb;color:#33507e;font-size:13px;font-weight:650;border:1px solid #dde7f5}
+.pill.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+section{padding:clamp(44px,5.5vw,72px) 0;scroll-margin-top:78px}
+.title{font-size:clamp(28px,3.6vw,38px);letter-spacing:-.028em;color:var(--navy);margin-bottom:8px;font-weight:800}
+.sub{color:var(--muted);margin-bottom:30px;max-width:800px;font-size:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 6px 22px rgba(10,22,51,.06);height:100%}
+.card.alt{background:linear-gradient(165deg,#ffffff 0,#f5f8fd 100%)}
+.card.dark{background:linear-gradient(160deg,var(--navy) 0,var(--navy2) 100%);border-color:rgba(255,255,255,.1);box-shadow:0 14px 34px rgba(10,22,51,.2)}
+.card.dark h3{color:#fff}.card.dark p{color:#b9c7de}
+.card h3{font-size:19px;line-height:1.32;margin-bottom:9px;color:var(--navy);letter-spacing:-.01em}.card p{color:var(--muted);font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:20px;width:100%}
 .featured-grid{display:grid;grid-template-columns:1.55fr .95fr;gap:22px;align-items:stretch}
-.featured-enrich{display:flex;flex-direction:column;gap:14px}.logo-box{background:linear-gradient(145deg,#041a63,#0b3bb8);border-radius:22px;padding:18px;display:flex;align-items:center;justify-content:center}
-.logo-box img{max-width:min(420px,100%);max-height:150px;object-fit:contain}
-.featured-linkedin{text-align:center;display:flex;flex-direction:column;align-items:center;gap:13px}
-.featured-linkedin img{width:min(250px,78%);aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 20px 42px rgba(3,22,84,.38)}
-.tag{display:inline-block;align-self:flex-start;background:#050505;color:#fff;font-size:12px;font-weight:850;letter-spacing:.09em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
-.proj-logo{height:54px;width:auto;max-width:180px;object-fit:contain;background:linear-gradient(145deg,#041a63,#0b3bb8);border-radius:14px;padding:7px 12px;margin-bottom:14px;box-shadow:0 8px 20px rgba(3,22,84,.18)}
-.timeline{border-left:3px solid rgba(255,255,255,.75);margin-left:10px}.item{position:relative;padding:0 0 28px 30px}.item:last-child{padding-bottom:4px}
-.item:before{content:"";position:absolute;left:-10px;top:7px;width:17px;height:17px;border-radius:50%;background:#050505;border:4px solid #fff}
-.item h3{color:#071d55}.item p,.item li{color:#243b73}.date{display:inline-block;background:#050505;color:#fff;font-weight:800;font-size:13px;padding:5px 13px;border-radius:999px;margin-bottom:8px}
+.featured-enrich{display:flex;flex-direction:column;gap:16px;background:radial-gradient(640px 360px at 92% -10%,rgba(37,99,235,.4) 0,transparent 55%),linear-gradient(160deg,var(--navy) 0,var(--navy2) 100%);border-color:rgba(255,255,255,.1)}
+.featured-enrich h3{color:#fff}.featured-enrich p{color:#c3d0e6}
+.featured-enrich .pill{background:rgba(255,255,255,.09);color:#dbe7fa;border-color:rgba(255,255,255,.18)}
+.featured-enrich .pill.dark{background:#fff;color:var(--navy);border-color:#fff}
+.featured-enrich .btn{background:#fff;color:var(--navy);border-color:#fff}
+.logo-box{background:transparent;border:none;box-shadow:none;padding:4px 0;display:flex;align-items:center;justify-content:flex-start}
+.logo-box img{max-width:min(400px,100%);max-height:148px;object-fit:contain;background:transparent}
+.featured-linkedin{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.featured-linkedin img{width:min(240px,78%);aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid #eaf1fe;box-shadow:0 14px 32px rgba(10,22,51,.16)}
+.tag{display:inline-block;align-self:flex-start;background:#eaf1fe;color:var(--accent);border:1px solid #d6e4fd;font-size:11.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;padding:6px 13px;border-radius:999px}
+.featured-enrich .tag{background:rgba(255,255,255,.1);color:#bcd4fb;border-color:rgba(255,255,255,.18)}
+.proj-logo{height:60px;width:auto;max-width:190px;object-fit:contain;background:transparent;border:none;box-shadow:none;padding:0;margin-bottom:16px;display:block}
+.timeline{border-left:2px solid #dbe5f3;margin-left:9px}.item{position:relative;padding:0 0 30px 30px}.item:last-child{padding-bottom:4px}
+.item:before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3.5px solid #fff;box-shadow:0 0 0 1.5px #c9dcfb}
+.item h3{color:var(--navy);font-size:18px}.item p,.item li{color:var(--muted);font-size:15px}
+.date{display:inline-block;background:#eef3fb;color:#33507e;border:1px solid #dde7f5;font-weight:700;font-size:12.5px;padding:5px 13px;border-radius:999px;margin-bottom:9px}
 .item ul{margin:8px 0 0 18px}.skills .pill{margin:0 6px 9px 0}
-.table-wrap{overflow-x:auto;border-radius:24px;box-shadow:0 22px 46px rgba(0,8,45,.3)}
-table{width:100%;min-width:680px;border-collapse:collapse;background:linear-gradient(150deg,#dbeafe,#fff)}
-th,td{text-align:left;padding:16px 18px;border-bottom:1px solid #bfd6ff;vertical-align:top}th{background:#062a9e;color:#fff}td{color:#243b73}
-.contact .card p{overflow-wrap:anywhere}footer{background:rgba(2,12,48,.72);color:#c9ddff;padding:38px 0;text-align:center;border-top:1px solid rgba(255,255,255,.18)}footer a{color:#fff;font-weight:750}
+.table-wrap{overflow-x:auto;border-radius:20px;border:1px solid var(--line);box-shadow:0 6px 22px rgba(10,22,51,.06);background:#fff}
+table{width:100%;min-width:680px;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{background:var(--navy);color:#fff;font-weight:700}td{color:var(--muted)}tr:last-child td{border-bottom:none}
+.contact .card p{overflow-wrap:anywhere}
+footer{background:var(--navy);color:#aebdd6;padding:40px 0;text-align:center;font-size:14.5px}footer a{color:#fff;font-weight:650}
 @media(max-width:900px){.hero-grid,.featured-grid{grid-template-columns:1fr}.hero-photo img{max-width:260px}}
-@media(max-width:560px){.nav{justify-content:center}.links{justify-content:center}.grid{grid-template-columns:1fr}.btn{width:100%;text-align:center}.card,.bento{border-radius:24px;padding:22px}h1{font-size:42px}}
+@media(max-width:560px){.nav{justify-content:center}.links{justify-content:center}.grid{grid-template-columns:1fr}.btn{width:100%;text-align:center}.card,.bento{border-radius:18px;padding:22px}h1{font-size:40px}section{padding:40px 0}}
 </style></head><body>
 <nav><div class="nav"><a class="logo" href="#home">Akter<span>.</span>Hossain</a><div class="links"><a href="#featured">Featured</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
 <header class="hero" id="home"><div class="wrap hero-grid">
@@ -55,8 +70,8 @@ th,td{text-align:left;padding:16px 18px;border-bottom:1px solid #bfd6ff;vertical
 <div class="bento light hero-photo"><img src="./Images/linkedin-profile-photo.jpg" alt="Akter Hossain"><div class="pills"><span class="pill dark">Software Engineer</span><span class="pill">Gulshan, Dhaka</span><span class="pill">ERP · Cloud · E-commerce</span></div></div>
 </div></header>
 <section id="featured"><div class="wrap"><h2 class="title">Featured</h2><p class="sub">Enrich Coder LLC first — current role, platforms and profile.</p><div class="featured-grid">
-<article class="bento featured-enrich"><span class="tag">Featured · Current Company</span><div class="logo-box"><img src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"></div><h3 style="font-size:30px;color:#fff">Enrich Coder LLC</h3><p style="color:#f2f7ff"><strong>Software Engineer · Sep 2025 – Present · Gulshan, Dhaka.</strong> Contributing to Enrich Coder's ERP/CRM/e-commerce/cloud platforms — Enrich Ecommerce Cloud, Enrich Cloud Portal, Al-Aqsa POS, HR &amp; Payroll Cloud, SalePro and SmartRetail POS — with ASP.NET Core, C#, Angular, Node.js and SQL Server.</p><div class="pills" style="justify-content:flex-start"><span class="pill dark">ERP / CRM</span><span class="pill">E-commerce Cloud</span><span class="pill">Cloud Portal</span><span class="pill">POS</span><span class="pill">HR &amp; Payroll</span></div><div class="btns"><a class="btn" href="#projects">See Enrich Projects</a></div></article>
-<article class="bento light featured-linkedin"><span class="tag">Featured Profile</span><a href="https://www.linkedin.com/in/eakterhossain/" target="_blank" rel="noopener" aria-label="Akter Hossain on LinkedIn"><img src="./Images/linkedin-profile-photo.jpg" alt="Akter Hossain LinkedIn profile photo"></a><h3 style="font-size:26px;color:#071d55">Akter Hossain on LinkedIn</h3><p style="color:#243b73">Software Engineer at Enrich Coder LLC. Connect for ERP, cloud platform and full-stack development.</p><a class="btn" href="https://www.linkedin.com/in/eakterhossain/" target="_blank" rel="noopener">View LinkedIn Profile</a></article>
+<article class="bento featured-enrich"><span class="tag">Featured · Current Company</span><div class="logo-box"><img src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"></div><h3 style="font-size:29px">Enrich Coder LLC</h3><p><strong style="color:#fff">Software Engineer · Sep 2025 – Present · Gulshan, Dhaka.</strong> Contributing to Enrich Coder's ERP/CRM/e-commerce/cloud platforms — Enrich Ecommerce Cloud, Enrich Cloud Portal, Al-Aqsa POS, HR &amp; Payroll Cloud, SalePro and SmartRetail POS — with ASP.NET Core, C#, Angular, Node.js and SQL Server.</p><div class="pills" style="justify-content:flex-start"><span class="pill dark">ERP / CRM</span><span class="pill">E-commerce Cloud</span><span class="pill">Cloud Portal</span><span class="pill">POS</span><span class="pill">HR &amp; Payroll</span></div><div class="btns"><a class="btn" href="#projects">See Enrich Projects</a></div></article>
+<article class="bento light featured-linkedin"><span class="tag">Featured Profile</span><a href="https://www.linkedin.com/in/eakterhossain/" target="_blank" rel="noopener" aria-label="Akter Hossain on LinkedIn"><img src="./Images/linkedin-profile-photo.jpg" alt="Akter Hossain LinkedIn profile photo"></a><h3 style="font-size:25px;color:var(--navy)">Akter Hossain on LinkedIn</h3><p style="color:var(--muted)">Software Engineer at Enrich Coder LLC. Connect for ERP, cloud platform and full-stack development.</p><a class="btn" href="https://www.linkedin.com/in/eakterhossain/" target="_blank" rel="noopener">View LinkedIn Profile</a></article>
 </div></div></section>
 <section id="about"><div class="wrap"><h2 class="title">About Me</h2><p class="sub">Software Engineer with production experience across ERP, HR &amp; payroll, billing, POS, e-commerce and mobile applications.</p><div class="grid">
 <div class="card"><h3>What I Do</h3><p>Design and build scalable business systems: ERP modules, HR &amp; payroll, association and production management, ISP billing, POS and e-commerce cloud platforms.</p></div>
@@ -72,12 +87,12 @@ th,td{text-align:left;padding:16px 18px;border-bottom:1px solid #bfd6ff;vertical
 <div class="item"><span class="date">Nov 2022 – Apr 2023</span><h3>Software Intern — U S Software</h3><p>Internship in professional web application development.</p></div>
 </div></div></div></section>
 <section id="projects"><div class="wrap"><h2 class="title">Projects</h2><p class="sub">Enrich Coder platforms first, then Central ERP, Tiger ERP and earlier portfolio projects.</p><div class="grid">
-<div class="card"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Enrich Ecommerce Cloud</h3><p>Enrich Coder e-commerce cloud platform for online store operations.</p></div>
-<div class="card alt"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Enrich Cloud Portal</h3><p>Enrich Coder cloud portal for platform access and management.</p></div>
-<div class="card"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Al-Aqsa POS</h3><p>Point-of-sale system in the Enrich Coder platform suite.</p></div>
-<div class="card alt"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>HR &amp; Payroll Cloud</h3><p>Cloud HR and payroll platform in the Enrich Coder suite.</p></div>
-<div class="card"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>SalePro</h3><p>Sales platform in the Enrich Coder product suite.</p></div>
-<div class="card alt"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>SmartRetail POS</h3><p>Retail point-of-sale platform in the Enrich Coder suite.</p></div>
+<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Enrich Ecommerce Cloud</h3><p>Enrich Coder e-commerce cloud platform for online store operations.</p></div>
+<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Enrich Cloud Portal</h3><p>Enrich Coder cloud portal for platform access and management.</p></div>
+<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Al-Aqsa POS</h3><p>Point-of-sale system in the Enrich Coder platform suite.</p></div>
+<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>HR &amp; Payroll Cloud</h3><p>Cloud HR and payroll platform in the Enrich Coder suite.</p></div>
+<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>SalePro</h3><p>Sales platform in the Enrich Coder product suite.</p></div>
+<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>SmartRetail POS</h3><p>Retail point-of-sale platform in the Enrich Coder suite.</p></div>
 <div class="card"><h3>Central ERP — Weblink</h3><p>Central ERP contribution at Weblink Communications Ltd.</p></div>
 <div class="card alt"><h3>Tiger ERP</h3><p>ERP system work across business modules and reporting.</p></div>
 <div class="card"><h3>Alex Mobile Mechanic</h3><p>Full-stack service platform using Flutter, Node.js &amp; MySQL.</p></div>
