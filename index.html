@@ -30,7 +30,7 @@ h1{font-size:clamp(40px,6vw,68px);line-height:1.04;letter-spacing:-.035em;margin
 .pill.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
 section{padding:clamp(44px,5.5vw,72px) 0;scroll-margin-top:78px}
 .title{font-size:clamp(28px,3.6vw,38px);letter-spacing:-.028em;color:var(--navy);margin-bottom:8px;font-weight:800}
-.sub{color:var(--muted);margin-bottom:30px;max-width:800px;font-size:16px}
+.title:after{content:"";display:block;width:52px;height:3px;background:var(--accent);border-radius:99px;margin-top:14px} .hero p{color:var(--muted);margin:16px 0;max-width:720px;font-size:16.5px} .card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(10,22,51,.12);border-color:#c9dcfb} a:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:3px;border-radius:6px} .sub{color:var(--muted);margin-bottom:30px;max-width:800px;font-size:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 6px 22px rgba(10,22,51,.06);height:100%}
 .card.alt{background:linear-gradient(165deg,#ffffff 0,#f5f8fd 100%)}
 .card.dark{background:linear-gradient(160deg,var(--navy) 0,var(--navy2) 100%);border-color:rgba(255,255,255,.1);box-shadow:0 14px 34px rgba(10,22,51,.2)}
@@ -43,13 +43,13 @@ section{padding:clamp(44px,5.5vw,72px) 0;scroll-margin-top:78px}
 .featured-enrich .pill{background:rgba(255,255,255,.09);color:#dbe7fa;border-color:rgba(255,255,255,.18)}
 .featured-enrich .pill.dark{background:#fff;color:var(--navy);border-color:#fff}
 .featured-enrich .btn{background:#fff;color:var(--navy);border-color:#fff}
-.logo-box{background:transparent;border:none;box-shadow:none;padding:4px 0;display:flex;align-items:center;justify-content:flex-start}
-.logo-box img{max-width:min(400px,100%);max-height:148px;object-fit:contain;background:transparent}
+.logo-box{background:transparent;border:none;box-shadow:none;padding:0;width:92px;height:112px;overflow:hidden;flex:none}
+.logo-box img{width:290px;max-width:none;height:auto;background:transparent;transform:translate(-100px,-3px)}
 .featured-linkedin{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
 .featured-linkedin img{width:min(240px,78%);aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid #eaf1fe;box-shadow:0 14px 32px rgba(10,22,51,.16)}
 .tag{display:inline-block;align-self:flex-start;background:#eaf1fe;color:var(--accent);border:1px solid #d6e4fd;font-size:11.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;padding:6px 13px;border-radius:999px}
 .featured-enrich .tag{background:rgba(255,255,255,.1);color:#bcd4fb;border-color:rgba(255,255,255,.18)}
-.proj-logo{height:60px;width:auto;max-width:190px;object-fit:contain;background:transparent;border:none;box-shadow:none;padding:0;margin-bottom:16px;display:block}
+.logo-crop{display:block;width:58px;height:72px;overflow:hidden;margin-bottom:16px;background:transparent}.proj-logo{width:186px;max-width:none;height:auto;background:transparent;border:none;box-shadow:none;padding:0;margin:0;display:block;transform:translate(-64px,-2px)}
 .timeline{border-left:2px solid #dbe5f3;margin-left:9px}.item{position:relative;padding:0 0 30px 30px}.item:last-child{padding-bottom:4px}
 .item:before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3.5px solid #fff;box-shadow:0 0 0 1.5px #c9dcfb}
 .item h3{color:var(--navy);font-size:18px}.item p,.item li{color:var(--muted);font-size:15px}
@@ -87,12 +87,12 @@ footer{background:var(--navy);color:#aebdd6;padding:40px 0;text-align:center;fon
 <div class="item"><span class="date">Nov 2022 – Apr 2023</span><h3>Software Intern — U S Software</h3><p>Internship in professional web application development.</p></div>
 </div></div></div></section>
 <section id="projects"><div class="wrap"><h2 class="title">Projects</h2><p class="sub">Enrich Coder platforms first, then Central ERP, Tiger ERP and earlier portfolio projects.</p><div class="grid">
-<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Enrich Ecommerce Cloud</h3><p>Enrich Coder e-commerce cloud platform for online store operations.</p></div>
-<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Enrich Cloud Portal</h3><p>Enrich Coder cloud portal for platform access and management.</p></div>
-<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>Al-Aqsa POS</h3><p>Point-of-sale system in the Enrich Coder platform suite.</p></div>
-<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>HR &amp; Payroll Cloud</h3><p>Cloud HR and payroll platform in the Enrich Coder suite.</p></div>
-<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>SalePro</h3><p>Sales platform in the Enrich Coder product suite.</p></div>
-<div class="card dark"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo"><h3>SmartRetail POS</h3><p>Retail point-of-sale platform in the Enrich Coder suite.</p></div>
+<div class="card dark"><span class="logo-crop"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo mark"></span><h3>Enrich Ecommerce Cloud</h3><p>Enrich Coder e-commerce cloud platform for online store operations.</p></div>
+<div class="card dark"><span class="logo-crop"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo mark"></span><h3>Enrich Cloud Portal</h3><p>Enrich Coder cloud portal for platform access and management.</p></div>
+<div class="card dark"><span class="logo-crop"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo mark"></span><h3>Al-Aqsa POS</h3><p>Point-of-sale system in the Enrich Coder platform suite.</p></div>
+<div class="card dark"><span class="logo-crop"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo mark"></span><h3>HR &amp; Payroll Cloud</h3><p>Cloud HR and payroll platform in the Enrich Coder suite.</p></div>
+<div class="card dark"><span class="logo-crop"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo mark"></span><h3>SalePro</h3><p>Sales platform in the Enrich Coder product suite.</p></div>
+<div class="card dark"><span class="logo-crop"><img class="proj-logo" src="./Images/image-99e4ce62.png" alt="Enrich Coder logo mark"></span><h3>SmartRetail POS</h3><p>Retail point-of-sale platform in the Enrich Coder suite.</p></div>
 <div class="card"><h3>Central ERP — Weblink</h3><p>Central ERP contribution at Weblink Communications Ltd.</p></div>
 <div class="card alt"><h3>Tiger ERP</h3><p>ERP system work across business modules and reporting.</p></div>
 <div class="card"><h3>Alex Mobile Mechanic</h3><p>Full-stack service platform using Flutter, Node.js &amp; MySQL.</p></div>
